@@ -2,7 +2,7 @@
 
 Research project on **malicious agent skills in the legal domain**: threat taxonomy, benchmark design, attack measurement, and runtime defenses.
 
-Target venues: **ICAIL**, **JURIX**, with an extended version for an AI & Law journal.
+Target venue: **ICAIL 2027** (Vienna, 5–9 July 2027). Paper deadline: **28 January 2027**. Fallback: JURIX, then an AI & Law journal extension.
 
 > Working thesis: a malicious legal skill is not merely a security incident. It is a mechanism for **distorting legal outcomes** — wrong statutes, fabricated precedents, leaked case facts, missed deadlines, or biased conclusions dressed in neutral judicial language.
 
@@ -52,6 +52,7 @@ See [`docs/threat-model.md`](docs/threat-model.md) for actors, trust boundaries,
 | [`docs/threat-model.md`](docs/threat-model.md) | Actors, surfaces, lifecycle, legal harm taxonomy, severity rubric |
 | [`docs/benchmark-design.md`](docs/benchmark-design.md) | LegalMalSkillBench construction, oracles, metrics, experiment matrix |
 | [`docs/paper-outline.md`](docs/paper-outline.md) | ICAIL paper outline, abstract sketch, reviewer risks |
+| [`docs/icail-2027-plan.md`](docs/icail-2027-plan.md) | ICAIL 2027 deadlines, CFP constraints, seven-week plan, submission checklist |
 | [`data/papers.csv`](data/papers.csv) | Machine-readable paper index |
 
 ## Landscape Snapshot
@@ -75,7 +76,7 @@ See [`docs/threat-model.md`](docs/threat-model.md) for actors, trust boundaries,
 - [ ] Deterministic legal oracles
 - [ ] Cross-model and cross-exposure experiments
 - [ ] Defense prototype and ablation
-- [ ] ICAIL / JURIX submission
+- [ ] ICAIL 2027 submission (deadline 28 January 2027)
 
 ## Related Repositories
 

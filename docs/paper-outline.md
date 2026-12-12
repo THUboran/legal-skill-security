@@ -117,12 +117,34 @@ Agent skills extend legal AI systems with reusable instructions, code, and legal
 
 ## Timeline Sketch
 
-| Phase | Deliverable |
-|---|---|
-| Weeks 1–2 | Taxonomy v0.1 and expert review |
-| Weeks 3–4 | Seed skill selection and task schema |
-| Weeks 5–7 | Attack generation and legal oracles |
-| Weeks 8–9 | Pilot experiments and scanner baselines |
-| Weeks 10–11 | Full experiments and defense ablation |
-| Weeks 12–13 | Paper draft and internal review |
-| Week 14 | Submission |
+ICAIL 2027 deadline: **28 January 2027**. See [`icail-2027-plan.md`](icail-2027-plan.md) for the full seven-week plan and compliance checklist.
+
+| Week | Dates | Deliverable |
+|---|---|---|
+| 1 | 12–18 Dec 2026 | Taxonomy freeze; legal experts; 30 seed skills |
+| 2 | 19–25 Dec 2026 | Attack generation v1; oracle v1 |
+| 3 | 26 Dec–1 Jan | Pilot experiments; scanner baselines; IAA round 1 |
+| 4 | 2–8 Jan 2027 | Full 180-skill experiment |
+| 5 | 9–15 Jan 2027 | Analysis; defense ablation; IAA round 2 |
+| 6 | 16–22 Jan 2027 | Full draft; internal review; anonymisation |
+| 7 | 23–28 Jan 2027 | Compliance check and submission |
+
+## ICAIL 2027 Hard Constraints
+
+- Long paper: up to **10 pages including references**; short paper: up to 5 pages.
+- **Double-anonymised** review; paper ID replaces author names.
+- **No arXiv/SSRN preprint before 19 April 2027.**
+- Must use authentic legal data, not purely synthetic or sanitised samples.
+- Human evaluation must be performed or validated by qualified legal professionals, with Cohen's or Fleiss' kappa.
+- Closed-source LLM studies must include an open-weights baseline of comparable scale.
+- Must thoroughly relate the work to ICAIL, JURIX, and *Artificial Intelligence and Law* journal prior work.
+- At least one author must present in person in Vienna, 5–9 July 2027.
+
+## Pre-Submission Anonymity Actions
+
+- [ ] Make `THUboran/legal-skill-security` private or create an anonymous mirror.
+- [ ] Remove names, affiliations, acknowledgements, and identifying links from the PDF.
+- [ ] Use paper ID on the first page.
+- [ ] Cite own prior work in the third person.
+- [ ] Use anonymous GitHub/OSF links for code and data.
+- [ ] Do not post the paper online before 19 April 2027.
