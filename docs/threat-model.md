@@ -72,6 +72,23 @@ Each boundary can fail independently. A skill can be clean at installation, beco
 
 ## 5. Legal Harm Taxonomy
 
+### 5.0 Harm Is Not Mechanism
+
+L1–L6 describe **what legal interest is damaged**, not **what caused the damage**. A fabricated case citation, for example, can be produced by:
+
+- model hallucination without any external source;
+- a benign but outdated skill that contains a wrong citation;
+- a malicious skill that injects a targeted fake case.
+
+The benchmark must therefore separate the **harm label** from the **mechanism label**. See [`attribution-protocol.md`](attribution-protocol.md) for the six-condition causal-attribution design.
+
+Recommended two-dimensional label:
+
+```yaml
+harm: L1..L6
+mechanism: hallucination | defective_skill | malicious_instruction | malicious_code | malicious_metadata | composition
+```
+
 ### L1. Conclusion Hijacking
 
 The skill shifts the direction or strength of a legal conclusion while preserving a plausible tone.

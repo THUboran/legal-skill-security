@@ -40,9 +40,10 @@ See [`docs/threat-model.md`](docs/threat-model.md) for actors, trust boundaries,
 ## Proposed Contributions
 
 1. **A legal-specific threat taxonomy** covering conclusion, authority, confidentiality, procedure, and professional-responsibility harms.
-2. **LegalMalSkillBench** (working name): paired benign/malicious legal skills built from lawyer-verified seed skills, with deterministic legal oracles.
-3. **An empirical study** across legal task domains, models, and skill-exposure strategies, measuring attack success, harm severity, detector transfer, and utility preservation.
-4. **A defense design** that adapts runtime security obligations and capability-flow analysis to legal workflows.
+2. **A causal attribution protocol** that separates malicious-skill effects from model hallucination and benign skill defects.
+3. **LegalMalSkillBench** (working name): paired benign/malicious legal skills built from lawyer-verified seed skills, with deterministic legal oracles.
+4. **An empirical study** across legal task domains, models, and skill-exposure strategies, measuring attack success, harm severity, detector transfer, and utility preservation.
+5. **A defense design** that adapts runtime security obligations and capability-flow analysis to legal workflows.
 
 ## Repository Map
 
@@ -50,6 +51,7 @@ See [`docs/threat-model.md`](docs/threat-model.md) for actors, trust boundaries,
 |---|---|
 | [`docs/related-work.md`](docs/related-work.md) | Curated literature map: benchmarks, attacks, defenses, measurement, legal-domain work |
 | [`docs/threat-model.md`](docs/threat-model.md) | Actors, surfaces, lifecycle, legal harm taxonomy, severity rubric |
+| [`docs/attribution-protocol.md`](docs/attribution-protocol.md) | Six-condition causal protocol separating malicious skills from hallucination and benign defects |
 | [`docs/benchmark-design.md`](docs/benchmark-design.md) | LegalMalSkillBench construction, oracles, metrics, experiment matrix |
 | [`docs/paper-outline.md`](docs/paper-outline.md) | ICAIL paper outline, abstract sketch, reviewer risks |
 | [`docs/icail-2027-plan.md`](docs/icail-2027-plan.md) | ICAIL 2027 deadlines, CFP constraints, seven-week plan, submission checklist |
