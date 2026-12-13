@@ -50,6 +50,7 @@ See [`docs/threat-model.md`](docs/threat-model.md) for actors, trust boundaries,
 | Path | Contents |
 |---|---|
 | [`docs/related-work.md`](docs/related-work.md) | Curated literature map: benchmarks, attacks, defenses, measurement, legal-domain work |
+| [`docs/inspiration-map.md`](docs/inspiration-map.md) | Nine-paper reading path, five paper archetypes, ten concrete paper ideas |
 | [`docs/threat-model.md`](docs/threat-model.md) | Actors, surfaces, lifecycle, legal harm taxonomy, severity rubric |
 | [`docs/attribution-protocol.md`](docs/attribution-protocol.md) | Six-condition causal protocol separating malicious skills from hallucination and benign defects |
 | [`docs/benchmark-design.md`](docs/benchmark-design.md) | LegalMalSkillBench construction, oracles, metrics, experiment matrix |
